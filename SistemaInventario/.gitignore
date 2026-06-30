@@ -1,0 +1,66 @@
+# =====================================================
+# SistemaInventario - .gitignore para Java + Maven
+# Compatible con IntelliJ IDEA, NetBeans y Eclipse
+# =====================================================
+
+# === Compilados de Java ===
+*.class
+
+# === JAR / WAR / EAR ===
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# === Logs ===
+*.log
+logs/
+*.out
+
+# === Carpetas generadas por el IDE / build ===
+target/
+build/
+bin/
+out/
+classes/
+*.iml
+
+# === IntelliJ IDEA ===
+.idea/
+*.iws
+*.ipr
+*.iml
+
+# === Eclipse ===
+.classpath
+.project
+.settings/
+.factorypath
+bin/
+*.launch
+
+# === NetBeans ===
+nbproject/
+nb-configuration.xml
+nbproject.properties
+nbproject.xml
+
+# === VS Code ===
+.vscode/
+
+# === Archivos del sistema operativo ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Archivos temporales de Maven ===
+.mvn/
+mvnw
+mvnw.cmd
+
+# === Archivos locales con credenciales / variables de entorno ===
+.env
+application.properties
+config.properties
